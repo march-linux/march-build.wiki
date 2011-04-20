@@ -1,0 +1,14 @@
+Welcome to the march wiki!
+
+[Arch]
+I use archiso-git to create this live CD, the packages are the latest. Like arch, which emphasizes on simplicity, I don't customized the distro at all. The packages are only bundled together to work properly.
+
+[openbox]
+I think openbox is really customizable and fast. Using this, march is able to boot in 10sec with initial mem 50mb.
+
+[Lnf]
+All packages I included are from the 1st GUI app of the [https://spreadsheets.google.com/lv?key=0Amc-8dVONQtedFZQNVZiRVRGc0hZaUdmQ1ZIc2hNeGc&f=0 LnF 2011]. They are carefully selected and compared one by one.
+Because it is a LiveCD after all, I only include image viewer, browser, pdf viewer, text editor, terminal, file manager, and archiver.
+
+[Traditional Chinese]
+The default language is zh_TW. The live CD includes font wqy-zenhei and input method Gcin.
