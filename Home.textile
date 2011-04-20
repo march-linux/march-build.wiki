@@ -3,7 +3,7 @@ Welcome to the march wiki!
 *Arch*
 I use archiso-git to create this live CD, the packages are the latest. Like arch, which emphasizes on simplicity, I don't customized the distro at all. The packages are only bundled together to work properly.
 
-*openbox*
+*Openbox*
 I think openbox is really customizable and fast. Using this, march is able to boot in 10sec with initial mem 50mb.
 
 *LnF*
