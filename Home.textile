@@ -18,6 +18,7 @@ March除了快速外，也包含不少美觀的特效。
 
 *使用說明*
 你可以從github下載 iso燒錄到cd 或是 usb。
+如要安裝，請按 Windows-T(terminal)，接者輸入 /march/setup 。 March 會把"整個硬碟格式化"，自動安裝過程約15分鐘。 請喝杯咖啡。
 
 *使用手冊*
 =March獨特的部分=
