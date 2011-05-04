@@ -54,3 +54,8 @@ Alt-Right mouse button	 Resize a window. The window is resized towards the edge 
 Alt-Scroll wheel	 Change desktops forward and backward
 Middle mouse button	 Open a menu listing all your windows
 Right mouse button	 Open a menu for launching applications (You should customize this menu to your liking)
+
+*圖片*
+!http://s2.postimage.org/rqs9qzok/image.jpg!
+!http://s1.postimage.org/g0paly4k/image.jpg!
+!http://s1.postimage.org/g0slon44/image.jpg!
