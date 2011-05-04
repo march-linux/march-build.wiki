@@ -36,6 +36,8 @@ Windows-Right	禁音/取消禁音
 
 *系統更新*
 March系統不需要像ubuntu半年後因為更新重新安裝。你只要在命令列打上 sudo pacman -Syu ，會進行全系統更新。
+March會在每次linux kernel更新時釋出iso，但是這僅僅是更新套件而已。如果你在每周執行sudo pacman -Syu，你的系統已在最新狀態。
+
 
 *安裝新套件*
 sudo pacman -S <套件名稱>
