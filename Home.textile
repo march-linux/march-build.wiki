@@ -16,6 +16,11 @@ March的預設語言是 zh_TW。 這個 live CD 包含 google android 字體(中
 5. 優雅易用
 March除了快速外，也包含不少美觀的特效。
 
+*圖片*
+!http://s2.postimage.org/rqs9qzok/image.jpg!
+!http://s1.postimage.org/g0paly4k/image.jpg!
+!http://s1.postimage.org/g0slon44/image.jpg!
+
 *使用說明*
 你可以從github下載 iso燒錄到cd 或是 usb。
 如要安裝，請按 Windows-T(terminal)，接者輸入 /march/setup 。 March 會把"整個硬碟格式化"，自動安裝過程約15分鐘。 請喝杯咖啡。
@@ -54,8 +59,3 @@ Alt-Right mouse button	 Resize a window. The window is resized towards the edge 
 Alt-Scroll wheel	 Change desktops forward and backward
 Middle mouse button	 Open a menu listing all your windows
 Right mouse button	 Open a menu for launching applications (You should customize this menu to your liking)
-
-*圖片*
-!http://s2.postimage.org/rqs9qzok/image.jpg!
-!http://s1.postimage.org/g0paly4k/image.jpg!
-!http://s1.postimage.org/g0slon44/image.jpg!
