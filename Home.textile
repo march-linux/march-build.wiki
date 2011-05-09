@@ -43,8 +43,10 @@ March會在每次linux kernel更新時釋出iso，但是這僅僅是更新套件
 sudo pacman -S <套件名稱>
 
 *推薦套件*
+這裡提供其他推荐的套件，但是由於這是live cd所以先不使用。
 影音: vlc
-office: libreoffice
+office: libreoffice libreoffice-zh-TW
+torrent: transmission-gtk
 
 *Openbox預設的快捷鍵*
 Alt-F4	 Close the active window
