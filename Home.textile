@@ -17,9 +17,9 @@ March的預設語言是 zh_TW。 這個 live CD 包含 google android 字體(中
 March除了快速外，也包含不少美觀的特效。
 
 *圖片*
-!http://s2.postimage.org/rqs9qzok/image.jpg!
-!http://s1.postimage.org/g0paly4k/image.jpg!
-!http://s1.postimage.org/g0slon44/image.jpg!
+!http://s2.postimage.org/1bt39rjc4/2011_05_23_163914_1366x768_scrot.png!
+!http://s2.postimage.org/1bt4xavtw/2011_05_23_164139_1366x768_scrot.png!
+!http://s2.postimage.org/1bt6ku8bo/2011_05_23_164301_1366x768_scrot.png!
 
 *使用說明*
 你可以從github下載 iso燒錄到cd 或是 usb。
@@ -27,7 +27,7 @@ March除了快速外，也包含不少美觀的特效。
 附註: 100 mb 會是開機區(ext2), 512 mb 會是 swap(記憶體不足使用) , 剩下是其他部分(ext4)
 
 *March獨特的快捷鍵*
-Windows-E(execute)	dmenu
+Windows-E(execute)	瀏覽器
 Windows-Q(quick)	開始功能表
 Windows-T(terminal)	命令列
 Windows-Up	提高音量
