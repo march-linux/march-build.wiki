@@ -4,7 +4,7 @@
 
 *We need your Help*
 You can donate any amount of money via PayPal.com. Even $1 dollars could make this project better.
-"Paypal":https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KHBA2E2LLSETE&lc=US&item_name=March%20Linux%20Live%20CD&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
+"Paypal":https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KHBA2E2LLSETE&lc=US&item_name=taylorchu&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 
 *March 特色*
 1. 使用Archlinux
