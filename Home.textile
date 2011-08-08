@@ -2,6 +2,10 @@
 
 *"dropbox.com 下載":http://dl.dropbox.com/u/10527821/march-2011.08.05-i686.iso*
 
+*We need your Help*
+You can donate any amount of money via PayPal.com. Even $1 dollars could make this project better.
+"Paypal":https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KHBA2E2LLSETE&lc=US&item_name=March%20Linux%20Live%20CD&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
+
 *March 特色*
 1. 使用Archlinux
 Arch Linux是朝向輕量（lightweight）以及簡單（simple）的Linux發行版。其中「簡單」（Simplicity）被定義為「避免不必要或複雜的修改」
@@ -31,13 +35,13 @@ windows: 使用Image Writer for Windows http://launchpad.net/win32-image-writer
 linux: dd if={path}/march-{date}-i686.iso of=/dev/{device}
 
 *安裝說明*
-如要安裝，請按 Windows-T(terminal)，接者輸入 /march/setup 。 最新的 March 會把讓你選擇和分割磁區，最後安裝bootloader，其他的自動安裝過程約15分鐘。 請喝杯咖啡。
-
+如要安裝，請開啟 terminal，接者輸入 /march/setup 。 最新的 March 會把讓你選擇和分割磁區，最後安裝bootloader，其他的自動安裝過程約15分鐘。 請喝杯咖啡。
 
 *系統更新*
 March系統不需要像ubuntu半年後因為更新重新安裝。你只要在命令列打上 sudo pacman -Syu ，會進行全系統更新。
 March會在每次linux kernel更新時釋出iso，但是這僅僅是更新套件而已。如果你在每周執行sudo pacman -Syu，你的系統已在最新狀態。
 
-
-*安裝新套件*
-sudo pacman -S <套件名稱>
+*套件管理*
+搜尋: sudo pacman -Ss <套件名稱>
+安裝: sudo pacman -S <套件名稱>
+移除: sudo pacman -Rns <套件名稱>
