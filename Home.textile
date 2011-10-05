@@ -26,8 +26,9 @@ en_US with droid font
 March contains droid font to support most asian languages (JP, KO, CH).
 
 *Screenshot*
-!http://s4.postimage.org/1y4v4d5us/2011_10_04_165513_1366x768_scrot.jpg!
-!http://s4.postimage.org/1y4wrwick/2011_10_04_165829_1366x768_scrot.png!
+<img src="http://i.imgur.com/PMMzP.png" alt="" title="Hosted by imgur.com" />
+
+<img src="http://i.imgur.com/XJV3h.jpg" alt="" title="Hosted by imgur.com" />
 
 *Installation*
 type /install in terminal. March uses sai(simple arch installer) to install arch.
