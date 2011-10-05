@@ -1,4 +1,4 @@
-歡迎來到 march wiki!
+Welcome to march wiki!
 
 *"Download from dropbox.com":http://dl.dropbox.com/u/10527821/release/march-2011.10.04-i686.iso*
 
@@ -6,42 +6,28 @@
 You can donate any amount of money via PayPal.com. Even $1 dollar could make this project better.
 "Paypal":https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KHBA2E2LLSETE&lc=US&item_name=taylorchu&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 
-*March 特色*
-1. 使用Archlinux
-Arch Linux是朝向輕量（lightweight）以及簡單（simple）的Linux發行版。其中「簡單」（Simplicity）被定義為「避免不必要或複雜的修改」
+*Feature*
 
-2. 使用Gnome3
-GNOME桌面主張簡單、好用和恰到好處，因此GNOME開發中有兩點很突出：
-易用性——設計和建立為所有人所用的桌面和應用程式，不論其技術技巧和身體殘疾。
-國際化——保證桌面和應用程式可以用於很多語言。
+use Archlinux
+1 Simple
+2 Elegant
+3 Versatile
+4 Expedient
 
-3. 使用精選套件
-所有使用的套件都是由 "LnF 2011":https://spreadsheets.google.com/lv?key=0Amc-8dVONQtedFZQNVZiRVRGc0hZaUdmQ1ZIc2hNeGc&f=0 提供。 他們被仔細選擇。因為這畢竟是Live CD，March僅含有 image viewer, browser, pdf viewer, text editor, terminal, file manager, 和 archiver。
+i3wm
+i3 is a dynamic tiling window manager inspired by Wmii that is primarily targeted at developers and advanced users.
+"i3 user guide":http://i3wm.org/docs/userguide.html
+"i3 cheat sheet (pdf)":http://i3wm.org/docs/refcard.pdf
 
-4. 支援繁體中文
-March的預設語言是 en_US。但是你仍然可以輸入和閱讀中文。這個 live CD 包含 google android 字體(中日韓) 還有 ibus-chewing 輸入法.
+use Lnf APPs
+All packages are from "LnF 2011":https://spreadsheets.google.com/lv?key=0Amc-8dVONQtedFZQNVZiRVRGc0hZaUdmQ1ZIc2hNeGc&f=0 .
 
-5. 優雅易用
-March除了快速外，也包含不少美觀的特效。
+en_US with droid font
+March contains droid font to support most asian languages (JP, KO, CH).
 
-*圖片*
-!http://s2.postimage.org/1bt39rjc4/2011_05_23_163914_1366x768_scrot.png!
-!http://s2.postimage.org/1bt4xavtw/2011_05_23_164139_1366x768_scrot.png!
-!http://s2.postimage.org/1bt6ku8bo/2011_05_23_164301_1366x768_scrot.png!
+*Screenshot*
+!http://s4.postimage.org/1y4v4d5us/2011_10_04_165513_1366x768_scrot.jpg!
+!http://s4.postimage.org/1y4wrwick/2011_10_04_165829_1366x768_scrot.png!
 
-*使用說明*
-你可以從github下載 iso燒錄到cd 或是 usb。
-windows: 使用Image Writer for Windows http://launchpad.net/win32-image-writer
-linux: dd if={path}/march-{date}-i686.iso of=/dev/{device}
-
-*安裝說明*
-如要安裝，請開啟 terminal，接者輸入 /march/setup 。 最新的 March 會把讓你選擇和分割磁區，最後安裝bootloader，其他的自動安裝過程約15分鐘。 請喝杯咖啡。
-
-*系統更新*
-March系統不需要像ubuntu半年後因為更新重新安裝。你只要在命令列打上 sudo pacman -Syu ，會進行全系統更新。
-March會在每次linux kernel更新時釋出iso，但是這僅僅是更新套件而已。如果你在每周執行sudo pacman -Syu，你的系統已在最新狀態。
-
-*套件管理*
-搜尋: sudo pacman -Ss <套件名稱>
-安裝: sudo pacman -S <套件名稱>
-移除: sudo pacman -Rns <套件名稱>
+*Installation*
+type /install in terminal. March uses sai(simple arch installer) to install arch.
