@@ -1,7 +1,5 @@
 Welcome to march wiki!
 
-*"Download from dropbox.com":http://dl.dropbox.com/u/10527821/release/march-2011.11.05-i686.iso*
-
 *We need your Help*
 You can donate any amount of money via PayPal.com. Even $1 dollar could make this project better.
 "Paypal":https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KHBA2E2LLSETE&lc=US&item_name=taylorchu&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
