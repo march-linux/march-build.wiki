@@ -3,30 +3,3 @@ Welcome to march wiki!
 *We need your Help*
 You can donate any amount of money via PayPal.com. Even $1 dollar could make this project better.
 "Paypal":https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KHBA2E2LLSETE&lc=US&item_name=taylorchu&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
-
-*Feature*
-
-use Archlinux
-1 Simple
-2 Elegant
-3 Versatile
-4 Expedient
-
-i3wm
-i3 is a dynamic tiling window manager inspired by Wmii that is primarily targeted at developers and advanced users.
-"i3 user guide":http://i3wm.org/docs/userguide.html
-"i3 cheat sheet (pdf)":http://i3wm.org/docs/refcard.pdf
-
-use Lnf APPs
-All packages are from "LnF 2011":https://spreadsheets.google.com/lv?key=0Amc-8dVONQtedFZQNVZiRVRGc0hZaUdmQ1ZIc2hNeGc&f=0 .
-
-en_US with droid font
-March contains droid font to support most asian languages (JP, KO, CH).
-
-*Screenshot*
-<img src="http://i.imgur.com/PMMzP.png" alt="" title="Hosted by imgur.com" />
-
-<img src="http://i.imgur.com/XJV3h.jpg" alt="" title="Hosted by imgur.com" />
-
-*Installation*
-type /install in terminal. March uses sai(simple arch installer) to install arch.
